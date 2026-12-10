@@ -9,7 +9,7 @@ public class App {
         System.out.println("Array: " + dynamicArray);
 
         // Reverse the array
-        dynamicArray.reverse();
+        dynamicArray.reverse()
         System.out.println("Reversed Array: " + dynamicArray);
 
         // Check if an element exists
